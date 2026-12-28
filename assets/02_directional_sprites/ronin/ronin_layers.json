@@ -1,0 +1,1046 @@
+{
+  "schemaVersion": 1,
+  "character": "Ronin",
+  "status": "artwork_prototype_registration_requires_in_game_visual_QA",
+  "coordinateSystem": {
+    "unit": "source pixel",
+    "anchor": "bottom center of base sprite, positioned at character ground point",
+    "sourceRect": "[x,y,width,height] in atlas",
+    "drawRect": "[x,y,width,height] relative to shared ground anchor; scale every layer together"
+  },
+  "atlasSize": [
+    1262,
+    1246
+  ],
+  "directions": [
+    "down",
+    "left",
+    "right",
+    "up"
+  ],
+  "poses": [
+    "idle",
+    "contact_a",
+    "passing",
+    "contact_b"
+  ],
+  "animations": {
+    "idle": {
+      "frames": [
+        {
+          "pose": 0,
+          "flipX": false
+        }
+      ],
+      "fps": 1
+    },
+    "walk": {
+      "fps": 7,
+      "frontBackFrames": [
+        {
+          "pose": 1,
+          "flipX": false
+        },
+        {
+          "pose": 2,
+          "flipX": false
+        },
+        {
+          "pose": 1,
+          "flipX": true
+        },
+        {
+          "pose": 2,
+          "flipX": true
+        }
+      ],
+      "sideFrames": [
+        {
+          "pose": 1,
+          "flipX": false
+        },
+        {
+          "pose": 2,
+          "flipX": false
+        },
+        {
+          "pose": 3,
+          "flipX": false
+        },
+        {
+          "pose": 2,
+          "flipX": false
+        }
+      ]
+    }
+  },
+  "drawOrder": [
+    "base",
+    "legs",
+    "torso",
+    "boots"
+  ],
+  "equipmentDefaults": {
+    "torso": "starter_vest",
+    "legs": "starter_trousers",
+    "boots": "starter_boots"
+  },
+  "layers": {
+    "base": {
+      "file": "ronin_base.png",
+      "frames": {
+        "down": [
+          {
+            "sourceRect": [
+              104,
+              53,
+              132,
+              230
+            ],
+            "drawRect": [
+              -66,
+              -228,
+              132,
+              230
+            ]
+          },
+          {
+            "sourceRect": [
+              406,
+              54,
+              135,
+              230
+            ],
+            "drawRect": [
+              -68,
+              -228,
+              135,
+              230
+            ]
+          },
+          {
+            "sourceRect": [
+              715,
+              54,
+              132,
+              230
+            ],
+            "drawRect": [
+              -66,
+              -228,
+              132,
+              230
+            ]
+          },
+          {
+            "sourceRect": [
+              1020,
+              54,
+              134,
+              229
+            ],
+            "drawRect": [
+              -67,
+              -227,
+              134,
+              229
+            ]
+          }
+        ],
+        "left": [
+          {
+            "sourceRect": [
+              108,
+              353,
+              130,
+              231
+            ],
+            "drawRect": [
+              -65,
+              -229,
+              130,
+              231
+            ]
+          },
+          {
+            "sourceRect": [
+              408,
+              355,
+              132,
+              226
+            ],
+            "drawRect": [
+              -66,
+              -224,
+              132,
+              226
+            ]
+          },
+          {
+            "sourceRect": [
+              717,
+              353,
+              129,
+              227
+            ],
+            "drawRect": [
+              -64,
+              -225,
+              129,
+              227
+            ]
+          },
+          {
+            "sourceRect": [
+              1020,
+              355,
+              135,
+              226
+            ],
+            "drawRect": [
+              -68,
+              -224,
+              135,
+              226
+            ]
+          }
+        ],
+        "right": [
+          {
+            "sourceRect": [
+              103,
+              652,
+              130,
+              229
+            ],
+            "drawRect": [
+              -65,
+              -227,
+              130,
+              229
+            ]
+          },
+          {
+            "sourceRect": [
+              407,
+              653,
+              134,
+              227
+            ],
+            "drawRect": [
+              -67,
+              -225,
+              134,
+              227
+            ]
+          },
+          {
+            "sourceRect": [
+              717,
+              652,
+              129,
+              227
+            ],
+            "drawRect": [
+              -64,
+              -225,
+              129,
+              227
+            ]
+          },
+          {
+            "sourceRect": [
+              1021,
+              653,
+              135,
+              227
+            ],
+            "drawRect": [
+              -67,
+              -225,
+              135,
+              227
+            ]
+          }
+        ],
+        "up": [
+          {
+            "sourceRect": [
+              109,
+              952,
+              127,
+              226
+            ],
+            "drawRect": [
+              -63,
+              -224,
+              127,
+              226
+            ]
+          },
+          {
+            "sourceRect": [
+              412,
+              952,
+              132,
+              227
+            ],
+            "drawRect": [
+              -66,
+              -225,
+              132,
+              227
+            ]
+          },
+          {
+            "sourceRect": [
+              718,
+              952,
+              128,
+              227
+            ],
+            "drawRect": [
+              -64,
+              -225,
+              128,
+              227
+            ]
+          },
+          {
+            "sourceRect": [
+              1025,
+              952,
+              130,
+              227
+            ],
+            "drawRect": [
+              -65,
+              -225,
+              130,
+              227
+            ]
+          }
+        ]
+      }
+    },
+    "legs": {
+      "file": "ronin_starter_trousers.png",
+      "frames": {
+        "down": [
+          {
+            "sourceRect": [
+              127,
+              168,
+              96,
+              105
+            ],
+            "drawRect": [
+              -33,
+              -70,
+              71,
+              43
+            ]
+          },
+          {
+            "sourceRect": [
+              429,
+              169,
+              97,
+              115
+            ],
+            "drawRect": [
+              -33,
+              -71,
+              68,
+              50
+            ]
+          },
+          {
+            "sourceRect": [
+              730,
+              166,
+              98,
+              118
+            ],
+            "drawRect": [
+              -26,
+              -71,
+              59,
+              48
+            ]
+          },
+          {
+            "sourceRect": [
+              1035,
+              165,
+              102,
+              120
+            ],
+            "drawRect": [
+              -27,
+              -70,
+              64,
+              49
+            ]
+          }
+        ],
+        "left": [
+          {
+            "sourceRect": [
+              132,
+              427,
+              75,
+              117
+            ],
+            "drawRect": [
+              -25,
+              -69,
+              48,
+              39
+            ]
+          },
+          {
+            "sourceRect": [
+              424,
+              431,
+              112,
+              114
+            ],
+            "drawRect": [
+              -32,
+              -64,
+              78,
+              42
+            ]
+          },
+          {
+            "sourceRect": [
+              736,
+              428,
+              77,
+              120
+            ],
+            "drawRect": [
+              -25,
+              -64,
+              47,
+              37
+            ]
+          },
+          {
+            "sourceRect": [
+              1027,
+              426,
+              124,
+              125
+            ],
+            "drawRect": [
+              -33,
+              -65,
+              85,
+              43
+            ]
+          }
+        ],
+        "right": [
+          {
+            "sourceRect": [
+              133,
+              702,
+              73,
+              119
+            ],
+            "drawRect": [
+              -20,
+              -68,
+              48,
+              41
+            ]
+          },
+          {
+            "sourceRect": [
+              411,
+              702,
+              134,
+              115
+            ],
+            "drawRect": [
+              -44,
+              -67,
+              85,
+              46
+            ]
+          },
+          {
+            "sourceRect": [
+              736,
+              702,
+              82,
+              121
+            ],
+            "drawRect": [
+              -25,
+              -66,
+              48,
+              38
+            ]
+          },
+          {
+            "sourceRect": [
+              1019,
+              704,
+              137,
+              118
+            ],
+            "drawRect": [
+              -51,
+              -66,
+              92,
+              44
+            ]
+          }
+        ],
+        "up": [
+          {
+            "sourceRect": [
+              123,
+              1002,
+              99,
+              106
+            ],
+            "drawRect": [
+              -32,
+              -67,
+              67,
+              43
+            ]
+          },
+          {
+            "sourceRect": [
+              428,
+              999,
+              99,
+              123
+            ],
+            "drawRect": [
+              -31,
+              -69,
+              63,
+              51
+            ]
+          },
+          {
+            "sourceRect": [
+              738,
+              999,
+              93,
+              117
+            ],
+            "drawRect": [
+              -26,
+              -69,
+              58,
+              50
+            ]
+          },
+          {
+            "sourceRect": [
+              1043,
+              1000,
+              90,
+              121
+            ],
+            "drawRect": [
+              -30,
+              -69,
+              59,
+              49
+            ]
+          }
+        ]
+      }
+    },
+    "torso": {
+      "file": "ronin_starter_vest.png",
+      "frames": {
+        "down": [
+          {
+            "sourceRect": [
+              117,
+              115,
+              104,
+              123
+            ],
+            "drawRect": [
+              -31,
+              -122,
+              67,
+              73
+            ]
+          },
+          {
+            "sourceRect": [
+              424,
+              115,
+              100,
+              123
+            ],
+            "drawRect": [
+              -35,
+              -124,
+              72,
+              73
+            ]
+          },
+          {
+            "sourceRect": [
+              730,
+              115,
+              98,
+              124
+            ],
+            "drawRect": [
+              -31,
+              -124,
+              69,
+              73
+            ]
+          },
+          {
+            "sourceRect": [
+              1032,
+              114,
+              103,
+              121
+            ],
+            "drawRect": [
+              -32,
+              -123,
+              70,
+              74
+            ]
+          }
+        ],
+        "left": [
+          {
+            "sourceRect": [
+              121,
+              397,
+              84,
+              134
+            ],
+            "drawRect": [
+              -24,
+              -125,
+              46,
+              72
+            ]
+          },
+          {
+            "sourceRect": [
+              425,
+              399,
+              95,
+              132
+            ],
+            "drawRect": [
+              -25,
+              -121,
+              55,
+              71
+            ]
+          },
+          {
+            "sourceRect": [
+              736,
+              397,
+              79,
+              130
+            ],
+            "drawRect": [
+              -22,
+              -122,
+              48,
+              72
+            ]
+          },
+          {
+            "sourceRect": [
+              1041,
+              397,
+              100,
+              136
+            ],
+            "drawRect": [
+              -25,
+              -122,
+              60,
+              73
+            ]
+          }
+        ],
+        "right": [
+          {
+            "sourceRect": [
+              134,
+              675,
+              76,
+              130
+            ],
+            "drawRect": [
+              -19,
+              -123,
+              46,
+              71
+            ]
+          },
+          {
+            "sourceRect": [
+              427,
+              674,
+              93,
+              132
+            ],
+            "drawRect": [
+              -30,
+              -123,
+              57,
+              72
+            ]
+          },
+          {
+            "sourceRect": [
+              739,
+              674,
+              79,
+              128
+            ],
+            "drawRect": [
+              -25,
+              -122,
+              48,
+              71
+            ]
+          },
+          {
+            "sourceRect": [
+              1036,
+              674,
+              99,
+              137
+            ],
+            "drawRect": [
+              -32,
+              -122,
+              56,
+              72
+            ]
+          }
+        ],
+        "up": [
+          {
+            "sourceRect": [
+              120,
+              949,
+              97,
+              123
+            ],
+            "drawRect": [
+              -32,
+              -121,
+              70,
+              72
+            ]
+          },
+          {
+            "sourceRect": [
+              427,
+              949,
+              94,
+              120
+            ],
+            "drawRect": [
+              -35,
+              -123,
+              68,
+              72
+            ]
+          },
+          {
+            "sourceRect": [
+              734,
+              951,
+              91,
+              122
+            ],
+            "drawRect": [
+              -32,
+              -124,
+              70,
+              72
+            ]
+          },
+          {
+            "sourceRect": [
+              1038,
+              950,
+              93,
+              120
+            ],
+            "drawRect": [
+              -38,
+              -123,
+              71,
+              72
+            ]
+          }
+        ]
+      }
+    },
+    "boots": {
+      "file": "ronin_starter_boots.png",
+      "frames": {
+        "down": [
+          {
+            "sourceRect": [
+              120,
+              218,
+              93,
+              71
+            ],
+            "drawRect": [
+              -38,
+              -37,
+              80,
+              37
+            ]
+          },
+          {
+            "sourceRect": [
+              427,
+              212,
+              83,
+              86
+            ],
+            "drawRect": [
+              -30,
+              -38,
+              66,
+              38
+            ]
+          },
+          {
+            "sourceRect": [
+              739,
+              208,
+              81,
+              88
+            ],
+            "drawRect": [
+              -24,
+              -39,
+              55,
+              39
+            ]
+          },
+          {
+            "sourceRect": [
+              1038,
+              215,
+              83,
+              88
+            ],
+            "drawRect": [
+              -27,
+              -37,
+              62,
+              37
+            ]
+          }
+        ],
+        "left": [
+          {
+            "sourceRect": [
+              125,
+              521,
+              72,
+              75
+            ],
+            "drawRect": [
+              -29,
+              -40,
+              54,
+              40
+            ]
+          },
+          {
+            "sourceRect": [
+              404,
+              521,
+              132,
+              74
+            ],
+            "drawRect": [
+              -53,
+              -37,
+              110,
+              37
+            ]
+          },
+          {
+            "sourceRect": [
+              739,
+              510,
+              69,
+              86
+            ],
+            "drawRect": [
+              -18,
+              -37,
+              48,
+              37
+            ]
+          },
+          {
+            "sourceRect": [
+              1012,
+              518,
+              139,
+              77
+            ],
+            "drawRect": [
+              -55,
+              -35,
+              118,
+              35
+            ]
+          }
+        ],
+        "right": [
+          {
+            "sourceRect": [
+              134,
+              810,
+              67,
+              73
+            ],
+            "drawRect": [
+              -21,
+              -38,
+              52,
+              38
+            ]
+          },
+          {
+            "sourceRect": [
+              402,
+              810,
+              143,
+              75
+            ],
+            "drawRect": [
+              -61,
+              -38,
+              123,
+              38
+            ]
+          },
+          {
+            "sourceRect": [
+              734,
+              802,
+              71,
+              85
+            ],
+            "drawRect": [
+              -32,
+              -38,
+              47,
+              38
+            ]
+          },
+          {
+            "sourceRect": [
+              1008,
+              811,
+              152,
+              75
+            ],
+            "drawRect": [
+              -65,
+              -38,
+              126,
+              38
+            ]
+          }
+        ],
+        "up": [
+          {
+            "sourceRect": [
+              121,
+              1113,
+              91,
+              70
+            ],
+            "drawRect": [
+              -36,
+              -33,
+              75,
+              33
+            ]
+          },
+          {
+            "sourceRect": [
+              431,
+              1108,
+              74,
+              79
+            ],
+            "drawRect": [
+              -29,
+              -35,
+              59,
+              35
+            ]
+          },
+          {
+            "sourceRect": [
+              740,
+              1109,
+              68,
+              78
+            ],
+            "drawRect": [
+              -22,
+              -35,
+              49,
+              35
+            ]
+          },
+          {
+            "sourceRect": [
+              1052,
+              1106,
+              67,
+              81
+            ],
+            "drawRect": [
+              -26,
+              -35,
+              48,
+              35
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "notes": [
+    "All four sheets have true RGBA transparency.",
+    "Keep shirt and base shorts as permanent modest fallback.",
+    "Each outfit item must supply a matching geometry table for every pose.",
+    "The starter vest and trousers include integrated waist detailing, not a standalone belt.",
+    "Registration boxes are initial estimates and should be visually calibrated using the actual rendered composite; no in-game animation or clipping test has been run.",
+    "When mirroring a frame flip the entire composite around the common ground anchor, not each tile independently."
+  ]
+}
