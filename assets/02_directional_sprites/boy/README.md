@@ -1,6 +1,6 @@
-# Ronin — modular exploration sprite prototype
+# Boy — modular exploration sprite prototype
 
-Four transparent 4-direction, 4-pose PNG atlases; see ronin_layers.json for exact source rectangles and initial draw rectangles.
+Four transparent 4-direction, 4-pose PNG atlases; see boy_layers.json for exact source rectangles and initial draw rectangles.
 
 - Keep the base body loaded, including permanent modest undershirt and shorts.
 - Save clothing IDs by slot (torso, legs, boots) in player customization/save data, not as a flattened sprite.

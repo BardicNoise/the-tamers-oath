@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "character": "Ronin",
+  "character": "Boy",
   "status": "artwork_prototype_registration_requires_in_game_visual_QA",
   "coordinateSystem": {
     "unit": "source pixel",
@@ -87,7 +87,7 @@
   },
   "layers": {
     "base": {
-      "file": "ronin_base.png",
+      "file": "boy_base.png",
       "frames": {
         "down": [
           {
@@ -324,7 +324,7 @@
       }
     },
     "legs": {
-      "file": "ronin_starter_trousers.png",
+      "file": "boy_starter_trousers.png",
       "frames": {
         "down": [
           {
@@ -561,7 +561,7 @@
       }
     },
     "torso": {
-      "file": "ronin_starter_vest.png",
+      "file": "boy_starter_vest.png",
       "frames": {
         "down": [
           {
@@ -798,7 +798,7 @@
       }
     },
     "boots": {
-      "file": "ronin_starter_boots.png",
+      "file": "boy_starter_boots.png",
       "frames": {
         "down": [
           {
