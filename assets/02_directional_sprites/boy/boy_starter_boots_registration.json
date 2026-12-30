@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "character": "boy",
+  "equipment": "starter_boots",
+  "atlasSize": [
+    1262,
+    1246
+  ],
+  "baseManifest": "boy_layers.json",
+  "bootSheet": "boy_starter_boots.png",
+  "coordinateSystem": {
+    "unit": "source pixel",
+    "anchor": "bottom center of base sprite, positioned at character ground point",
+    "sourceRect": "[x,y,width,height] in atlas",
+    "drawRect": "[x,y,width,height] relative to shared ground anchor; scale every layer together"
+  },
+  "baseOcclusion": {
+    "file": "boy_starter_boots_base_occlusion.png",
+    "mode": "destination-out",
+    "applyToLayer": "base",
+    "requiresEquippedAndVisible": "starter_boots",
+    "sourceRectFrom": "layers.base.frames[direction][poseIndex].sourceRect",
+    "drawRectFrom": "layers.base.frames[direction][poseIndex].drawRect",
+    "applyDirections": [
+      "left",
+      "right"
+    ],
+    "applyPoseIndices": [
+      1,
+      3
+    ],
+    "notes": "Opaque mask regions suppress the portions of the original fallback footwear that otherwise protrude beyond the starter boots. Apply only to an isolated base-layer buffer when this particular footwear item is equipped and visible; never to the complete composite. Other frames are transparent."
+  },
+  "frames": {
+    "down": [
+      {
+        "pose": "idle",
+        "poseIndex": 0,
+        "sourceRect": [
+          120,
+          218,
+          93,
+          71
+        ],
+        "drawRect": [
+          -38,
+          -38,
+          80,
+          38
+        ]
+      },
+      {
+        "pose": "contact_a",
+        "poseIndex": 1,
+        "sourceRect": [
+          427,
+          212,
+          83,
+          86
+        ],
+        "drawRect": [
+          -33,
+          -46,
+          70,
+          46
+        ]
+      },
+      {
+        "pose": "passing",
+        "poseIndex": 2,
+        "sourceRect": [
+          739,
+          208,
+          81,
+          88
+        ],
+        "drawRect": [
+          -26,
+          -45,
+          58,
+          45
+        ]
+      },
+      {
+        "pose": "contact_b",
+        "poseIndex": 3,
+        "sourceRect": [
+          1038,
+          215,
+          83,
+          88
+        ],
+        "drawRect": [
+          -29,
+          -45,
+          65,
+          45
+        ]
+      }
+    ],
+    "left": [
+      {
+        "pose": "idle",
+        "poseIndex": 0,
+        "sourceRect": [
+          125,
+          521,
+          72,
+          75
+        ],
+        "drawRect": [
+          -29,
+          -40,
+          54,
+          40
+        ]
+      },
+      {
+        "pose": "contact_a",
+        "poseIndex": 1,
+        "sourceRect": [
+          404,
+          521,
+          132,
+          74
+        ],
+        "drawRect": [
+          -54,
+          -48,
+          112,
+          48
+        ]
+      },
+      {
+        "pose": "passing",
+        "poseIndex": 2,
+        "sourceRect": [
+          739,
+          510,
+          69,
+          86
+        ],
+        "drawRect": [
+          -19,
+          -43,
+          49,
+          43
+        ]
+      },
+      {
+        "pose": "contact_b",
+        "poseIndex": 3,
+        "sourceRect": [
+          1012,
+          518,
+          139,
+          77
+        ],
+        "drawRect": [
+          -59,
+          -50,
+          123,
+          50
+        ]
+      }
+    ],
+    "right": [
+      {
+        "pose": "idle",
+        "poseIndex": 0,
+        "sourceRect": [
+          134,
+          810,
+          67,
+          73
+        ],
+        "drawRect": [
+          -22,
+          -39,
+          53,
+          39
+        ]
+      },
+      {
+        "pose": "contact_a",
+        "poseIndex": 1,
+        "sourceRect": [
+          402,
+          810,
+          143,
+          75
+        ],
+        "drawRect": [
+          -61,
+          -49,
+          123,
+          49
+        ]
+      },
+      {
+        "pose": "passing",
+        "poseIndex": 2,
+        "sourceRect": [
+          734,
+          802,
+          71,
+          85
+        ],
+        "drawRect": [
+          -33,
+          -44,
+          49,
+          44
+        ]
+      },
+      {
+        "pose": "contact_b",
+        "poseIndex": 3,
+        "sourceRect": [
+          1008,
+          811,
+          152,
+          75
+        ],
+        "drawRect": [
+          -65,
+          -51,
+          126,
+          51
+        ]
+      }
+    ],
+    "up": [
+      {
+        "pose": "idle",
+        "poseIndex": 0,
+        "sourceRect": [
+          121,
+          1113,
+          91,
+          70
+        ],
+        "drawRect": [
+          -36,
+          -36,
+          75,
+          36
+        ]
+      },
+      {
+        "pose": "contact_a",
+        "poseIndex": 1,
+        "sourceRect": [
+          431,
+          1108,
+          74,
+          79
+        ],
+        "drawRect": [
+          -31,
+          -46,
+          62,
+          46
+        ]
+      },
+      {
+        "pose": "passing",
+        "poseIndex": 2,
+        "sourceRect": [
+          740,
+          1109,
+          68,
+          78
+        ],
+        "drawRect": [
+          -23,
+          -45,
+          51,
+          45
+        ]
+      },
+      {
+        "pose": "contact_b",
+        "poseIndex": 3,
+        "sourceRect": [
+          1052,
+          1106,
+          67,
+          81
+        ],
+        "drawRect": [
+          -27,
+          -46,
+          50,
+          46
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "This is a registration sidecar, not a replacement character manifest. Merge only the 16 boot drawRects into the current manifest, retaining all current sourceRects, arm data and other layers.",
+    "The existing boot sheet is unchanged. Use the same composite flipX and ground anchor.",
+    "Validated through offline still-frame rendering; live gameplay animation QA is pending."
+  ]
+}
